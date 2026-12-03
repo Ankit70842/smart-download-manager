@@ -1,11 +1,17 @@
 # Smart Downloads Manager
 
+[![Windows tests](https://github.com/Ankit70842/smart-download-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/Ankit70842/smart-download-manager/actions/workflows/tests.yml)
+
 An offline-first Windows utility built on **Open Folder Organizer**. Organize
 downloads by purpose and subject, inspect every suggestion, and restore individual
 files or whole operations when it is safe. Python's standard-library HTTP server,
 SQLite, and a small amount of HTML/CSS/JavaScript power the local dashboard.
 Built for Windows users who want a readable plan before organizing files, with
 an audit trail and a safe way to undo changes.
+
+**Scan → Preview → Organize** — review suggestions before moving files, with journaled undo when safe.
+
+[Quick start](#run-locally) · [Try with disposable files](#try-disposable-files-first)
 
 ![Smart Downloads Manager desktop dashboard](docs/screenshots/dashboard.png)
 
