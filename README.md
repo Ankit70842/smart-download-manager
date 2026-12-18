@@ -1,6 +1,9 @@
 # Smart Downloads Manager
 
 [![Windows tests](https://github.com/Ankit70842/smart-download-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/Ankit70842/smart-download-manager/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
+![Storage](https://img.shields.io/badge/storage-SQLite-003B57?logo=sqlite&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Windows-0078D4?logo=windows&logoColor=white)
 
 An offline-first Windows utility built on **Open Folder Organizer**. Organize
 downloads by purpose and subject, inspect every suggestion, and restore individual
